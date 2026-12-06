@@ -1,0 +1,7 @@
+.venv/
+data/
+data_big/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
