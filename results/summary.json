@@ -2,15 +2,15 @@
   "mode": "real",
   "n_trades": 6718349,
   "n_wallets": 238852,
-  "top1pct_gain_share": 0.7994616189817714,
+  "top1pct_gain_share": 0.7994616189817716,
   "groups": {
     "Skilled": {
       "% wallets": 0.9,
-      "% of gains": 26.9
+      "% of gains": 27.0
     },
     "Lucky": {
       "% wallets": 50.1,
-      "% of gains": 72.3
+      "% of gains": 72.2
     },
     "Unlucky": {
       "% wallets": 48.1,
@@ -26,17 +26,17 @@
     }
   },
   "persistence": {
-    "pnl_rank_corr": 0.043406506585105795,
-    "pnl_rank_corr_winners": -0.07118193807032315,
-    "pvalue_corr": 0.13545891673619842,
-    "skilled_stay_skilled": 0.24480968858131488
+    "pnl_rank_corr": 0.0434067200539825,
+    "pnl_rank_corr_winners": -0.0711850562128841,
+    "pvalue_corr": 0.13673242750925352,
+    "skilled_stay_skilled": 0.2467419635099913
   },
   "kmeans_k": 3,
   "auc": {
     "Baseline: past PnL": 0.527,
     "Baseline: past skill (1 \u2212 p)": 0.52,
     "Logistic regression (behavior)": 0.583,
-    "Decision tree (behavior)": 0.598,
+    "Decision tree (behavior)": 0.601,
     "Random forest (behavior)": 0.627,
     "Random forest (behavior + skill p)": 0.629
   },
@@ -55,8 +55,8 @@
   },
   "robustness": {
     "tested": 33414,
-    "skilled_beyond_luck_p05": 442,
-    "bh_skilled": 842,
+    "skilled_beyond_luck_p05": 453,
+    "bh_skilled": 849,
     "persistence": [
       {
         "train group": "all tested in both halves",
@@ -66,20 +66,20 @@
       },
       {
         "train group": "raw Skilled in train (p<0.05)",
-        "wallets": 904,
+        "wallets": 906,
         "skilled in test (p<0.05)": 0.313,
         "lift vs everyone": 3.5
       },
       {
         "train group": "strict Skilled in train (p<0.01)",
-        "wallets": 496,
-        "skilled in test (p<0.05)": 0.504,
-        "lift vs everyone": 5.7
+        "wallets": 487,
+        "skilled in test (p<0.05)": 0.513,
+        "lift vs everyone": 5.8
       },
       {
         "train group": "BH Skilled in train (FDR 10%)",
-        "wallets": 394,
-        "skilled in test (p<0.05)": 0.602,
+        "wallets": 398,
+        "skilled in test (p<0.05)": 0.601,
         "lift vs everyone": 6.8
       }
     ],
@@ -97,7 +97,7 @@
       {
         "model": "Past skill (1 \u2212 p)",
         "AUC: profitable": 0.521,
-        "AUC: top-20% return": 0.495
+        "AUC: top-20% return": 0.496
       },
       {
         "model": "Price level only",
@@ -118,30 +118,30 @@
     "cluster_skill_tested": [
       {
         "cluster": 0,
-        "wallets": 32806,
-        "tested": 22956,
-        "skilled": 1419,
-        "share tested": 0.7,
-        "skilled rate among tested": 0.062,
-        "skilled beyond luck": 271.0
+        "wallets": 26153,
+        "tested": 1140,
+        "skilled": 380,
+        "share tested": 0.044,
+        "skilled rate among tested": 0.333,
+        "skilled beyond luck": 323.0
       },
       {
         "cluster": 1,
-        "wallets": 26153,
-        "tested": 1140,
-        "skilled": 378,
-        "share tested": 0.044,
-        "skilled rate among tested": 0.332,
-        "skilled beyond luck": 321.0
+        "wallets": 55598,
+        "tested": 9317,
+        "skilled": 307,
+        "share tested": 0.168,
+        "skilled rate among tested": 0.033,
+        "skilled beyond luck": -159.0
       },
       {
         "cluster": 2,
-        "wallets": 55599,
-        "tested": 9318,
-        "skilled": 316,
-        "share tested": 0.168,
-        "skilled rate among tested": 0.034,
-        "skilled beyond luck": -150.0
+        "wallets": 32807,
+        "tested": 22957,
+        "skilled": 1437,
+        "share tested": 0.7,
+        "skilled rate among tested": 0.063,
+        "skilled beyond luck": 289.0
       }
     ]
   }

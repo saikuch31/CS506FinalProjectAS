@@ -1,0 +1,221 @@
+{
+  "n_trades_clean": 6718349,
+  "n_wallets": 238852,
+  "roles": {
+    "Pure taker": {
+      "wallets": 172758.0,
+      "% wallets": 72.3,
+      "% of $ volume": 12.7,
+      "strict MMs": 0.0
+    },
+    "Mostly taker": {
+      "wallets": 13991.0,
+      "% wallets": 5.9,
+      "% of $ volume": 17.7,
+      "strict MMs": 0.0
+    },
+    "Mixed": {
+      "wallets": 34854.0,
+      "% wallets": 14.6,
+      "% of $ volume": 38.0,
+      "strict MMs": 0.0
+    },
+    "Mostly maker": {
+      "wallets": 7025.0,
+      "% wallets": 2.9,
+      "% of $ volume": 26.9,
+      "strict MMs": 95.0
+    },
+    "Pure maker": {
+      "wallets": 10224.0,
+      "% wallets": 4.3,
+      "% of $ volume": 4.7,
+      "strict MMs": 44.0
+    }
+  },
+  "classifier": {
+    "n": 87316,
+    "maker_share": 0.10773512300151175,
+    "auc_logistic": 0.9582944076967799,
+    "auc_random_forest": 0.9830620794024982,
+    "top_features": [
+      {
+        "feature": "frac_buys",
+        "AUC drop": 0.13613452914798213,
+        "makers vs takers (median)": "higher"
+      },
+      {
+        "feature": "log median_gap_min",
+        "AUC drop": 0.013720333001162622,
+        "makers vs takers (median)": "lower"
+      },
+      {
+        "feature": "market_hhi",
+        "AUC drop": 0.011208810828766014,
+        "makers vs takers (median)": "higher"
+      },
+      {
+        "feature": "log n_markets",
+        "AUC drop": 0.008002512041189158,
+        "makers vs takers (median)": "lower"
+      },
+      {
+        "feature": "log n_counterparties",
+        "AUC drop": 0.005456900847035362,
+        "makers vs takers (median)": "higher"
+      },
+      {
+        "feature": "price_std",
+        "AUC drop": 0.005424540151137758,
+        "makers vs takers (median)": "lower"
+      },
+      {
+        "feature": "frac_both_sides",
+        "AUC drop": 0.004935257847533658,
+        "makers vs takers (median)": "lower"
+      },
+      {
+        "feature": "frac_sureshot",
+        "AUC drop": 0.004056988041853571,
+        "makers vs takers (median)": "lower"
+      }
+    ]
+  },
+  "revenue_by_role": {
+    "Pure taker": {
+      "wallets": 172758.0,
+      "total_pnl": -1474037.808194938,
+      "median_pnl": 0.015090500000000076,
+      "share_profitable": 0.5256949026962572,
+      "usd_traded": 229093469.230863,
+      "return_per_$100": -0.6434220116111276,
+      "% of all gains": 21.54711334189422
+    },
+    "Mostly taker": {
+      "wallets": 13991.0,
+      "total_pnl": -6685600.275648957,
+      "median_pnl": -1.0566639999999996,
+      "share_profitable": 0.4307054535058252,
+      "usd_traded": 320579265.6198,
+      "return_per_$100": -2.0854749488315107,
+      "% of all gains": 19.669954885706257
+    },
+    "Mixed": {
+      "wallets": 34854.0,
+      "total_pnl": 4808401.837078047,
+      "median_pnl": 0.0,
+      "share_profitable": 0.44910196821024845,
+      "usd_traded": 685962055.1973109,
+      "return_per_$100": 0.7009719853520109,
+      "% of all gains": 36.743460049845346
+    },
+    "Mostly maker": {
+      "wallets": 7025.0,
+      "total_pnl": 3200226.5781269553,
+      "median_pnl": 0.5,
+      "share_profitable": 0.5385053380782918,
+      "usd_traded": 486671593.564161,
+      "return_per_$100": 0.657574146600576,
+      "% of all gains": 17.999050878278727
+    },
+    "Pure maker": {
+      "wallets": 10224.0,
+      "total_pnl": 151009.6686388935,
+      "median_pnl": 0.36818650000000086,
+      "share_profitable": 0.545481220657277,
+      "usd_traded": 84651554.249383,
+      "return_per_$100": 0.178389717681993,
+      "% of all gains": 4.040420844275454
+    }
+  },
+  "strict_market_makers": {
+    "wallets": 139,
+    "total_pnl": 406157.3258998417,
+    "share_profitable": 0.697841726618705
+  },
+  "decomposition_by_side": {
+    "Maker side": {
+      "total": 716164.6843567351,
+      "spread": -851400.5817773121,
+      "directional": 1567565.2661342588,
+      "usd": 901065206.0522106
+    },
+    "Taker side": {
+      "total": -716164.6843566825,
+      "spread": 851400.5817773145,
+      "directional": -1567565.2661342914,
+      "usd": 901065206.0522114
+    }
+  },
+  "decomposition_by_role": {
+    "Pure taker": {
+      "resolved_pnl": -1493680.2062359941,
+      "spread": -1893310.8252800945,
+      "directional": 399630.61904409144
+    },
+    "Mostly taker": {
+      "resolved_pnl": -6631323.646172002,
+      "spread": -686499.779503051,
+      "directional": -5944823.86666895
+    },
+    "Mixed": {
+      "resolved_pnl": 4895918.770858001,
+      "spread": 512204.00397075317,
+      "directional": 4383714.766887249
+    },
+    "Mostly maker": {
+      "resolved_pnl": 3081223.953293001,
+      "spread": 1915049.0623703112,
+      "directional": 1166174.8909226882
+    },
+    "Pure maker": {
+      "resolved_pnl": 147861.12825700024,
+      "spread": 152557.5384420805,
+      "directional": -4696.410185080425
+    }
+  },
+  "skill_by_role": {
+    "Pure taker": {
+      "tested": 17648.0,
+      "skilled rate": 0.058,
+      "anti-skilled rate": 0.073,
+      "PnL of skilled": 1989350.0
+    },
+    "Mostly taker": {
+      "tested": 5042.0,
+      "skilled rate": 0.059,
+      "anti-skilled rate": 0.066,
+      "PnL of skilled": 3258262.0
+    },
+    "Mixed": {
+      "tested": 8333.0,
+      "skilled rate": 0.056,
+      "anti-skilled rate": 0.048,
+      "PnL of skilled": 7833055.0
+    },
+    "Mostly maker": {
+      "tested": 2079.0,
+      "skilled rate": 0.124,
+      "anti-skilled rate": 0.055,
+      "PnL of skilled": 5111459.0
+    },
+    "Pure maker": {
+      "tested": 447.0,
+      "skilled rate": 0.266,
+      "anti-skilled rate": 0.058,
+      "PnL of skilled": 254982.0
+    }
+  },
+  "top100": {
+    "role_mix": {
+      "Pure taker": 0.15,
+      "Mostly taker": 0.17,
+      "Mixed": 0.37,
+      "Mostly maker": 0.3,
+      "Pure maker": 0.01
+    },
+    "spread_pnl": 6542392.060503099,
+    "directional_pnl": 31915130.123302903
+  },
+  "markout_horizon_hours": 1.0
+}
