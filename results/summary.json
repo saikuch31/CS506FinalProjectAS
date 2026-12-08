@@ -144,5 +144,125 @@
         "skilled beyond luck": -150.0
       }
     ]
+  },
+  "exploration": {
+    "wallets_modeled": 26320,
+    "auc_top20_return": [
+      {
+        "model": "Baseline: past PnL",
+        "AUC (top-20% return)": 0.496,
+        "avg return/$, model's top 10%": -0.0441,
+        "avg return/$, everyone": -0.0473
+      },
+      {
+        "model": "Baseline: past skill (1 \u2212 p)",
+        "AUC (top-20% return)": 0.495,
+        "avg return/$, model's top 10%": -0.0278,
+        "avg return/$, everyone": -0.0473
+      },
+      {
+        "model": "Basic behavior (Sec. 5b)",
+        "AUC (top-20% return)": 0.68,
+        "avg return/$, model's top 10%": 0.0045,
+        "avg return/$, everyone": -0.0473
+      },
+      {
+        "model": "+ timing / market info / style",
+        "AUC (top-20% return)": 0.687,
+        "avg return/$, model's top 10%": 0.0085,
+        "avg return/$, everyone": -0.0473
+      },
+      {
+        "model": "+ past performance",
+        "AUC (top-20% return)": 0.691,
+        "avg return/$, model's top 10%": 0.0167,
+        "avg return/$, everyone": -0.0473
+      }
+    ],
+    "top_single_features": [
+      {
+        "feature": "frac_maker_volume",
+        "family": "behavior",
+        "spearman_rho": 0.07711596540308235,
+        "n": 26320
+      },
+      {
+        "feature": "frac_vol_last24h",
+        "family": "market/timing",
+        "spearman_rho": -0.06254382991900889,
+        "n": 26320
+      },
+      {
+        "feature": "med_hours_left",
+        "family": "market/timing",
+        "spearman_rho": 0.060123957649792635,
+        "n": 26320
+      },
+      {
+        "feature": "frac_buys",
+        "family": "behavior",
+        "spearman_rho": 0.056314831776616364,
+        "n": 26320
+      },
+      {
+        "feature": "frac_sports",
+        "family": "market/timing",
+        "spearman_rho": -0.046180346505075055,
+        "n": 26320
+      },
+      {
+        "feature": "p_value",
+        "family": "past performance",
+        "spearman_rho": -0.045435338675817685,
+        "n": 10786
+      },
+      {
+        "feature": "frac_culture",
+        "family": "market/timing",
+        "spearman_rho": 0.04171858607905745,
+        "n": 26320
+      },
+      {
+        "feature": "frac_longshot",
+        "family": "behavior",
+        "spearman_rho": 0.03340463202947367,
+        "n": 26320
+      },
+      {
+        "feature": "frac_both_sides",
+        "family": "behavior",
+        "spearman_rho": -0.03206569696888356,
+        "n": 26320
+      },
+      {
+        "feature": "avg_life_frac",
+        "family": "market/timing",
+        "spearman_rho": -0.03198481978232284,
+        "n": 26320
+      }
+    ]
+  },
+  "market_test": {
+    "markets": 2161,
+    "snapshot_hours_before_end": 24,
+    "brier_price": 0.13982321601466233,
+    "brier_recalibrated": 0.14006016978982633,
+    "brier_price_plus_flows": 0.14055317863043681,
+    "bss_flows_vs_price": -0.005220610972772599,
+    "flows_vs_recal_improvement": -0.0004930088406104871,
+    "ci95": [
+      -0.001615875770328478,
+      0.0005648118613382039
+    ],
+    "bss_flows_ci95": [
+      -0.013493064619537837,
+      0.0026114726619740273
+    ],
+    "coefficients": {
+      "logit(price)": 2.279,
+      "skilled net buying": 0.125,
+      "anti-skilled net buying": -0.1,
+      "market-maker net buying": 0.043
+    }
   }
 }

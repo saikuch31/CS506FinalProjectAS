@@ -28,6 +28,10 @@ Usage
   python build_dataset.py --validate --start 2025-10-01 --end 2025-10-07
 """
 
+
+# python build_dataset.py --start 2025-11-01 --end 2025-11-30 --category Sports Politics Culture Tech --max-events 100000 --lookback-days 30 --out data_big
+
+
 import argparse
 import json
 import os
