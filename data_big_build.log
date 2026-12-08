@@ -1,0 +1,106 @@
+1. events / markets / predictions
+  2025-11-01: +311 events | total 311 events, 1324 markets
+  2025-11-02: +204 events | total 515 events, 2334 markets
+  2025-11-03: +237 events | total 752 events, 2883 markets
+  2025-11-04: +407 events | total 1159 events, 3999 markets
+  2025-11-05: +196 events | total 1355 events, 4549 markets
+  2025-11-06: +223 events | total 1578 events, 5129 markets
+  2025-11-07: +210 events | total 1788 events, 5740 markets
+  2025-11-08: +420 events | total 2208 events, 7294 markets
+  2025-11-09: +355 events | total 2563 events, 8842 markets
+  2025-11-10: +111 events | total 2674 events, 9121 markets
+  2025-11-11: +159 events | total 2833 events, 9588 markets
+  2025-11-12: +202 events | total 3035 events, 10013 markets
+  2025-11-13: +214 events | total 3249 events, 10550 markets
+  2025-11-14: +171 events | total 3420 events, 11095 markets
+  2025-11-15: +342 events | total 3762 events, 12506 markets
+  2025-11-16: +328 events | total 4090 events, 14341 markets
+  2025-11-17: +78 events | total 4168 events, 14791 markets
+  2025-11-18: +145 events | total 4313 events, 15347 markets
+  2025-11-19: +152 events | total 4465 events, 15771 markets
+  2025-11-20: +175 events | total 4640 events, 16263 markets
+  2025-11-21: +192 events | total 4832 events, 17203 markets
+  2025-11-22: +369 events | total 5201 events, 18532 markets
+  2025-11-23: +307 events | total 5508 events, 20139 markets
+  2025-11-24: +115 events | total 5623 events, 20616 markets
+  2025-11-25: +202 events | total 5825 events, 21397 markets
+  2025-11-26: +261 events | total 6086 events, 22154 markets
+  2025-11-27: +195 events | total 6281 events, 23114 markets
+  2025-11-28: +235 events | total 6516 events, 24079 markets
+  2025-11-29: +438 events | total 6954 events, 25848 markets
+  2025-11-30: +420 events | total 7374 events, 28414 markets
+2-3. trades from HF reference (reconciled on-chain fills)
+  2025-10-02: 5967 trades kept
+  2025-10-03: 8205 trades kept
+  2025-10-04: 7474 trades kept
+  2025-10-05: 9979 trades kept
+  2025-10-06: 7200 trades kept
+  2025-10-07: 18508 trades kept
+  2025-10-08: 10190 trades kept
+  2025-10-09: 10953 trades kept
+  2025-10-10: 12034 trades kept
+  2025-10-11: 12175 trades kept
+  2025-10-12: 15390 trades kept
+  2025-10-13: 16137 trades kept
+  2025-10-14: 19378 trades kept
+  2025-10-15: 18180 trades kept
+  2025-10-16: 20090 trades kept
+  2025-10-17: 16848 trades kept
+  2025-10-18: 20557 trades kept
+  2025-10-19: 20725 trades kept
+  2025-10-20: 27854 trades kept
+  2025-10-21: 26369 trades kept
+  2025-10-22: 21916 trades kept
+  2025-10-23: 26142 trades kept
+  2025-10-24: 36381 trades kept
+  2025-10-25: 42251 trades kept
+  2025-10-26: 31779 trades kept
+  2025-10-27: 47795 trades kept
+  2025-10-28: 62837 trades kept
+  2025-10-29: 64447 trades kept
+  2025-10-30: 83224 trades kept
+  2025-10-31: 97815 trades kept
+  2025-11-01: 231068 trades kept
+  2025-11-02: 242929 trades kept
+  2025-11-03: 175536 trades kept
+  2025-11-04: 242145 trades kept
+  2025-11-05: 240059 trades kept
+  2025-11-06: 170432 trades kept
+  2025-11-07: 173238 trades kept
+  2025-11-08: 228742 trades kept
+  2025-11-09: 295741 trades kept
+  2025-11-10: 174851 trades kept
+  2025-11-11: 202162 trades kept
+  2025-11-12: 209654 trades kept
+  2025-11-13: 246465 trades kept
+  2025-11-14: 209872 trades kept
+  2025-11-15: 232538 trades kept
+  2025-11-16: 261745 trades kept
+  2025-11-17: 209566 trades kept
+  2025-11-18: 248308 trades kept
+  2025-11-19: 219602 trades kept
+  2025-11-20: 192396 trades kept
+  2025-11-21: 220489 trades kept
+  2025-11-22: 278200 trades kept
+  2025-11-23: 246215 trades kept
+  2025-11-24: 195258 trades kept
+  2025-11-25: 246395 trades kept
+  2025-11-26: 206651 trades kept
+  2025-11-27: 208608 trades kept
+  2025-11-28: 181064 trades kept
+  2025-11-29: 244300 trades kept
+  2025-11-30: 223523 trades kept
+  2025-12-01: 47341 trades kept
+  wrote trades for 61 days
+4. pnl
+5. user features
+  trades_source: hf
+  days_read: 61
+  days_missing: 0
+  hf_rows_scanned: 44325343
+  trades_kept: 7523893
+  pnl_sum_check: -7.450580596923828e-09
+  n_events: 7374
+  n_markets: 28414
+  n_users: 304198
+EXIT CODE: 0

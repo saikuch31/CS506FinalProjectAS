@@ -1,0 +1,200 @@
+{
+  "n_wallets": 238852,
+  "zero_sum_check": 6.51925802230835e-09,
+  "statement": {
+    "Skilled": {
+      "wallets": 2096,
+      "total PnL": 17568195.93802542,
+      "gross gains": 17569054.742330752,
+      "gross losses": -858.8043053319997,
+      "mean PnL": 8381.772871195333,
+      "median PnL": 182.1505145,
+      "% profitable": 99.90458015267176,
+      "$ traded": 311232440.9863889,
+      "return per $100": 5.644718745368104,
+      "top 10 share of gains": 0.6085375000062818,
+      "spread-adjusted PnL": 16944983.370198697,
+      "best wallet": 2925705.800378,
+      "worst wallet": -817.8745693319999
+    },
+    "Lucky": {
+      "wallets": 116056,
+      "total PnL": 52754441.944287494,
+      "gross gains": 52754441.944287494,
+      "gross losses": 0.0,
+      "mean PnL": 454.5602290643094,
+      "median PnL": 3.484313999999956,
+      "% profitable": 100.0,
+      "$ traded": 756092603.0809132,
+      "return per $100": 6.977246137486942,
+      "top 10 share of gains": 0.2067515575448451,
+      "spread-adjusted PnL": 53168662.40936981,
+      "best wallet": 1705074.703797,
+      "worst wallet": 0.0050000000000000044
+    },
+    "Unlucky": {
+      "wallets": 118405,
+      "total PnL": -61482003.73698095,
+      "gross gains": 3.420522514475305,
+      "gross losses": -61482007.15750346,
+      "mean PnL": -519.2517523498243,
+      "median PnL": -9.388973999999996,
+      "% profitable": 3.035344791182805,
+      "$ traded": 607492296.0343739,
+      "return per $100": -10.120622786219185,
+      "top 10 share of gains": 0.014617649727024173,
+      "spread-adjusted PnL": -60586013.12549296,
+      "best wallet": 0.005,
+      "worst wallet": -3020672.214677
+    },
+    "Anti-skilled": {
+      "wallets": 2156,
+      "total PnL": -9246791.47123179,
+      "gross gains": 0.0,
+      "gross losses": -9246791.47123179,
+      "mean PnL": -4288.86431875315,
+      "median PnL": -151.10769685000008,
+      "% profitable": 0.0,
+      "$ traded": 56552709.588901006,
+      "return per $100": -16.35074877658304,
+      "top 10 share of gains": null,
+      "spread-adjusted PnL": -9187133.222055055,
+      "best wallet": -0.15498500000000037,
+      "worst wallet": -4219057.878245
+    },
+    "Market maker": {
+      "wallets": 139,
+      "total PnL": 406157.32589984155,
+      "gross gains": 582200.6782649016,
+      "gross losses": -176043.35236506007,
+      "mean PnL": 2921.995150358572,
+      "median PnL": 207.2648360000032,
+      "% profitable": 69.7841726618705,
+      "$ traded": 75587888.17094103,
+      "return per $100": 0.5373312255811699,
+      "top 10 share of gains": 0.7469035440090046,
+      "spread-adjusted PnL": -340499.4320204788,
+      "best wallet": 109889.953356,
+      "worst wallet": -61630.388004000066
+    }
+  },
+  "pnl_by_category": {
+    "Skilled": {
+      "Sports": 16671331.967579931,
+      "Politics": 560259.0293374917,
+      "Culture": 269847.93043900025,
+      "Tech": 64976.28639199998,
+      "Finance": 1780.7242770000018
+    },
+    "Lucky": {
+      "Sports": 47757250.31748043,
+      "Politics": 3370311.29458614,
+      "Culture": 1127950.7055779998,
+      "Tech": 489383.9723750005,
+      "Finance": 9545.654268
+    },
+    "Unlucky": {
+      "Sports": -55656513.87273575,
+      "Politics": -3769335.46111822,
+      "Culture": -1516393.6149250008,
+      "Tech": -528151.5935050001,
+      "Finance": -11609.194697
+    },
+    "Anti-skilled": {
+      "Sports": -9043051.50300132,
+      "Politics": -101097.64288647102,
+      "Culture": -71257.85214300001,
+      "Tech": -31004.765962,
+      "Finance": -379.7072390000001
+    },
+    "Market maker": {
+      "Sports": 270983.09067678446,
+      "Politics": -60137.219918943,
+      "Culture": 189852.83105100002,
+      "Tech": 4796.100699999999,
+      "Finance": 662.5233909999995
+    }
+  },
+  "volume": {
+    "Skilled": {
+      "trades": 2147053,
+      "shares": 573707168.245873,
+      "usd_volume": 311232440.986389,
+      "maker_share_%": 67.942145410856,
+      "avg_trade_usd": 144.9579684276024,
+      "median_trade_usd": 8.8,
+      "median_usd_per_wallet": 1872.0219415000001,
+      "mean_usd_per_wallet": 148488.76001259015,
+      "wallets": 2096,
+      "total PnL": 17568195.93802542,
+      "% of wallets": 0.87753085592752,
+      "% of trades": 15.979022524730405,
+      "% of $ volume": 17.224111002535206,
+      "trades_per_wallet": 1024.3573473282443
+    },
+    "Lucky": {
+      "trades": 5011424,
+      "shares": 1560838043.009342,
+      "usd_volume": 756092603.080913,
+      "maker_share_%": 47.29885226678895,
+      "avg_trade_usd": 150.8738041484642,
+      "median_trade_usd": 7.241379000000001,
+      "median_usd_per_wallet": 23.651783000000002,
+      "mean_usd_per_wallet": 6514.8945602201775,
+      "wallets": 116056,
+      "total PnL": 52754441.944287494,
+      "% of wallets": 48.589084453971495,
+      "% of trades": 37.296544136066764,
+      "% of $ volume": 41.84339808018589,
+      "trades_per_wallet": 43.181084993451435
+    },
+    "Unlucky": {
+      "trades": 4333959,
+      "shares": 1317370469.895684,
+      "usd_volume": 607492296.034374,
+      "maker_share_%": 41.003576061137146,
+      "avg_trade_usd": 140.17029142047122,
+      "median_trade_usd": 7.6,
+      "median_usd_per_wallet": 69.018997,
+      "mean_usd_per_wallet": 5130.630429748524,
+      "wallets": 118405,
+      "total PnL": -61482003.73698095,
+      "% of wallets": 49.57253864317653,
+      "% of trades": 32.25464321665933,
+      "% of $ volume": 33.61961467422553,
+      "trades_per_wallet": 36.60283771800177
+    },
+    "Anti-skilled": {
+      "trades": 507679,
+      "shares": 111280703.45088899,
+      "usd_volume": 56552709.588901,
+      "maker_share_%": 36.83028102270946,
+      "avg_trade_usd": 111.39462059470847,
+      "median_trade_usd": 4.1711,
+      "median_usd_per_wallet": 1036.375087,
+      "mean_usd_per_wallet": 26230.38478149397,
+      "wallets": 2156,
+      "total PnL": -9246791.47123179,
+      "% of wallets": 0.9026510140170483,
+      "% of trades": 3.778301782178925,
+      "% of $ volume": 3.1297192039693784,
+      "trades_per_wallet": 235.4726345083488
+    },
+    "Market maker": {
+      "trades": 1436583,
+      "shares": 198151619.252152,
+      "usd_volume": 75587888.170941,
+      "maker_share_%": 85.29906311882525,
+      "avg_trade_usd": 52.61644344318497,
+      "median_trade_usd": 5.67,
+      "median_usd_per_wallet": 54356.108094999996,
+      "mean_usd_per_wallet": 543797.7566254748,
+      "wallets": 139,
+      "total PnL": 406157.32589984155,
+      "% of wallets": 0.058195032907407095,
+      "% of trades": 10.691488340364575,
+      "% of $ volume": 4.18315703908399,
+      "trades_per_wallet": 10335.129496402878
+    }
+  }
+}
