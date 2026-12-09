@@ -1,3 +1,5 @@
+Video: https://www.youtube.com/watch?v=KffYCajxMFw
+
 # Skill or luck? Who wins on Polymarket
 
 CS506 Final Project · Alex Chappuis and Sai Kuchulakanti
