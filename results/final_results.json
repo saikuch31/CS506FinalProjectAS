@@ -1,0 +1,701 @@
+{
+  "split": "2025-11-17 03:23:09+00:00",
+  "cleaning": {
+    "raw trades": 7523893,
+    "after dropping dust trades": 7523808,
+    "after dropping self-trades": 7523808,
+    "after dropping markets with incomplete history": 6718349,
+    "markets dropped for incomplete history": 502,
+    "markets kept": 25197,
+    "first-half trades": 3214845,
+    "second-half trades": 3503504
+  },
+  "wallets": 238852,
+  "brier": {
+    "All trades": 0.1569,
+    "Trades 24h+ before close": 0.1258
+  },
+  "top_share_of_gains": {
+    "top 0.1%": 64.0,
+    "top 1%": 86.0,
+    "top 10%": 99.0
+  },
+  "share_profitable": 0.51,
+  "concentration_check": {
+    "gain_share_%": {
+      "0.1": 64.8945267742159,
+      "1": 87.09061188585953,
+      "10": 99.21218644063617
+    },
+    "volume_share_%": {
+      "0.1": 59.32819485677436,
+      "1": 84.41828609215615,
+      "10": 97.48264706123706
+    },
+    "follow_the_money": [
+      {
+        "group": "top 0.1% by profit",
+        "wallets": 159,
+        "% of all gains": 64.9,
+        "% of all $ bet (top by volume)": 59.3,
+        "median $ bet": 545593.0,
+        "in top 10% by $ bet": "100%",
+        "return per $": 0.079
+      },
+      {
+        "group": "top 1% by profit",
+        "wallets": 1588,
+        "% of all gains": 87.1,
+        "% of all $ bet (top by volume)": 84.4,
+        "median $ bet": 19370.0,
+        "in top 10% by $ bet": "99%",
+        "return per $": 0.077
+      },
+      {
+        "group": "top 10% by profit",
+        "wallets": 15880,
+        "% of all gains": 99.2,
+        "% of all $ bet (top by volume)": 97.5,
+        "median $ bet": 966.0,
+        "in top 10% by $ bet": "40%",
+        "return per $": 0.074
+      },
+      {
+        "group": "all wallets",
+        "wallets": 158803,
+        "% of all gains": 100.0,
+        "% of all $ bet (top by volume)": 100.0,
+        "median $ bet": 24.0,
+        "in top 10% by $ bet": "10%",
+        "return per $": 0.0
+      }
+    ],
+    "top_earners_fair_test": [
+      {
+        "group": "top 0.1% by first-half profit",
+        "wallets": 72,
+        "tested (10+ events)": 54,
+        "fair test: skilled %": 9.3,
+        "+/-": 7.7,
+        "fair test: anti-skilled %": 11.1,
+        "coin-flip: skilled %": 15.8
+      },
+      {
+        "group": "top 1% by first-half profit",
+        "wallets": 720,
+        "tested (10+ events)": 398,
+        "fair test: skilled %": 6.8,
+        "+/-": 2.5,
+        "fair test: anti-skilled %": 15.8,
+        "coin-flip: skilled %": 13.7
+      },
+      {
+        "group": "top 10% by first-half profit",
+        "wallets": 7201,
+        "tested (10+ events)": 2485,
+        "fair test: skilled %": 4.1,
+        "+/-": 0.8,
+        "fair test: anti-skilled %": 18.9,
+        "coin-flip: skilled %": 8.9
+      },
+      {
+        "group": "all wallets",
+        "wallets": 72014,
+        "tested (10+ events)": 10118,
+        "fair test: skilled %": 2.9,
+        "+/-": 0.3,
+        "fair test: anti-skilled %": 18.8,
+        "coin-flip: skilled %": 8.3
+      }
+    ]
+  },
+  "simulation_no_skill": [
+    {
+      "style": "Favorites (90-98\u00a2)",
+      "coin-flip: skilled": 0.359,
+      "fair-price: skilled": 0.0,
+      "coin-flip: anti-skilled": 0.002,
+      "fair-price: anti-skilled": 0.059
+    },
+    {
+      "style": "Middle (30-70\u00a2)",
+      "coin-flip: skilled": 0.047,
+      "fair-price: skilled": 0.05,
+      "coin-flip: anti-skilled": 0.047,
+      "fair-price: anti-skilled": 0.05
+    },
+    {
+      "style": "Longshots (2-10\u00a2)",
+      "coin-flip: skilled": 0.001,
+      "fair-price: skilled": 0.05,
+      "coin-flip: anti-skilled": 0.353,
+      "fair-price: anti-skilled": 0.0
+    }
+  ],
+  "luck_table": [
+    {
+      "test": "Coin-flip",
+      "half": "First half",
+      "wallets tested": 17860,
+      "skilled %": 7.4,
+      "anti-skilled %": 5.9,
+      "luck alone %": 5.0
+    },
+    {
+      "test": "Fair, every bet",
+      "half": "First half",
+      "wallets tested": 14263,
+      "skilled %": 3.3,
+      "anti-skilled %": 18.5,
+      "luck alone %": 5.0
+    },
+    {
+      "test": "Fair, one bet per event",
+      "half": "First half",
+      "wallets tested": 14263,
+      "skilled %": 3.2,
+      "anti-skilled %": 18.0,
+      "luck alone %": 5.0
+    },
+    {
+      "test": "Coin-flip",
+      "half": "Second half",
+      "wallets tested": 18320,
+      "skilled %": 7.3,
+      "anti-skilled %": 6.1,
+      "luck alone %": 5.0
+    },
+    {
+      "test": "Fair, every bet",
+      "half": "Second half",
+      "wallets tested": 14574,
+      "skilled %": 3.0,
+      "anti-skilled %": 17.8,
+      "luck alone %": 5.0
+    },
+    {
+      "test": "Fair, one bet per event",
+      "half": "Second half",
+      "wallets tested": 14574,
+      "skilled %": 3.1,
+      "anti-skilled %": 17.4,
+      "luck alone %": 5.0
+    }
+  ],
+  "skilled_by_style_first_half": [
+    {
+      "test": "Coin-flip",
+      "extreme-price share": "<10%",
+      "wallets": 7804,
+      "skilled %": 4.4
+    },
+    {
+      "test": "Coin-flip",
+      "extreme-price share": "10-30%",
+      "wallets": 6172,
+      "skilled %": 5.5
+    },
+    {
+      "test": "Coin-flip",
+      "extreme-price share": "30-50%",
+      "wallets": 2171,
+      "skilled %": 8.7
+    },
+    {
+      "test": "Coin-flip",
+      "extreme-price share": "50-70%",
+      "wallets": 798,
+      "skilled %": 12.2
+    },
+    {
+      "test": "Coin-flip",
+      "extreme-price share": "70%+",
+      "wallets": 915,
+      "skilled %": 38.3
+    },
+    {
+      "test": "Fair-price",
+      "extreme-price share": "<10%",
+      "wallets": 6979,
+      "skilled %": 4.0
+    },
+    {
+      "test": "Fair-price",
+      "extreme-price share": "10-30%",
+      "wallets": 4663,
+      "skilled %": 2.3
+    },
+    {
+      "test": "Fair-price",
+      "extreme-price share": "30-50%",
+      "wallets": 1324,
+      "skilled %": 3.1
+    },
+    {
+      "test": "Fair-price",
+      "extreme-price share": "50-70%",
+      "wallets": 518,
+      "skilled %": 2.7
+    },
+    {
+      "test": "Fair-price",
+      "extreme-price share": "70%+",
+      "wallets": 779,
+      "skilled %": 2.3
+    }
+  ],
+  "persistence": [
+    {
+      "test": "Coin-flip",
+      "wallets tested in both halves": 8274,
+      "skilled in first half": 910,
+      "skilled again %": 31.0,
+      "+/-": 3.0,
+      "any wallet %": 8.9,
+      "times more likely": 3.5,
+      "rank correlation": 0.14
+    },
+    {
+      "test": "Fair-price",
+      "wallets tested in both halves": 6580,
+      "skilled in first half": 274,
+      "skilled again %": 7.3,
+      "+/-": 3.1,
+      "any wallet %": 2.7,
+      "times more likely": 2.7,
+      "rank correlation": 0.33
+    }
+  ],
+  "p_value_spread": [
+    {
+      "half": "First half",
+      "wallets tested": 14263,
+      "beat prices clearly % (p<0.05)": 3.2,
+      "did better than prices % (p<0.5)": 36.6,
+      "did worse than prices % (p>0.5)": 63.3,
+      "lost to prices clearly % (p>0.95)": 18.0,
+      "median skill score (z)": -0.39
+    },
+    {
+      "half": "Second half",
+      "wallets tested": 14574,
+      "beat prices clearly % (p<0.05)": 3.1,
+      "did better than prices % (p<0.5)": 37.0,
+      "did worse than prices % (p>0.5)": 63.0,
+      "lost to prices clearly % (p>0.95)": 17.4,
+      "median skill score (z)": -0.36
+    },
+    {
+      "half": "If prices were fair for every wallet",
+      "wallets tested": null,
+      "beat prices clearly % (p<0.05)": 5.0,
+      "did better than prices % (p<0.5)": 50.0,
+      "did worse than prices % (p>0.5)": 50.0,
+      "lost to prices clearly % (p>0.95)": 5.0,
+      "median skill score (z)": 0.0
+    }
+  ],
+  "fair_test_by_role": [
+    {
+      "role (by maker share)": "Pure taker",
+      "wallets": 8736,
+      "skilled %": 2.9,
+      "anti-skilled %": 20.5,
+      "typical score (median z)": -0.47
+    },
+    {
+      "role (by maker share)": "Mostly taker",
+      "wallets": 2147,
+      "skilled %": 3.6,
+      "anti-skilled %": 18.9,
+      "typical score (median z)": -0.5
+    },
+    {
+      "role (by maker share)": "Mixed",
+      "wallets": 1580,
+      "skilled %": 3.4,
+      "anti-skilled %": 11.1,
+      "typical score (median z)": -0.08
+    },
+    {
+      "role (by maker share)": "Mostly maker",
+      "wallets": 1410,
+      "skilled %": 3.9,
+      "anti-skilled %": 10.9,
+      "typical score (median z)": -0.21
+    },
+    {
+      "role (by maker share)": "Pure maker",
+      "wallets": 390,
+      "skilled %": 5.4,
+      "anti-skilled %": 11.3,
+      "typical score (median z)": -0.08
+    }
+  ],
+  "return_target_check": {
+    "wallets": 26320,
+    "auc_top20": 0.666,
+    "auc_bottom20": 0.663,
+    "top_decile_in_top20_%": 40.6,
+    "top_decile_in_bottom20_%": 32.5
+  },
+  "model": {
+    "wallets": 9644,
+    "skilled_rate": 0.0287,
+    "auc": [
+      {
+        "model": "Baseline: past profit",
+        "AUC": 0.546,
+        "95% CI low": 0.511,
+        "95% CI high": 0.586
+      },
+      {
+        "model": "Baseline: past skill",
+        "AUC": 0.613,
+        "95% CI low": 0.584,
+        "95% CI high": 0.644
+      },
+      {
+        "model": "Logistic: behavior",
+        "AUC": 0.621,
+        "95% CI low": 0.59,
+        "95% CI high": 0.656
+      },
+      {
+        "model": "Logistic: behavior + track record",
+        "AUC": 0.659,
+        "95% CI low": 0.628,
+        "95% CI high": 0.691
+      },
+      {
+        "model": "Boosting: behavior + track record",
+        "AUC": 0.64,
+        "95% CI low": 0.609,
+        "95% CI high": 0.673
+      }
+    ],
+    "auc_gaps": [
+      {
+        "comparison": "Logistic: behavior  vs  Baseline: past skill",
+        "AUC gap": 0.009,
+        "95% CI low": -0.035,
+        "95% CI high": 0.055,
+        "verdict": "no clear difference"
+      },
+      {
+        "comparison": "Logistic: behavior + track record  vs  Baseline: past skill",
+        "AUC gap": 0.047,
+        "95% CI low": 0.013,
+        "95% CI high": 0.082,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Logistic: behavior + track record  vs  Baseline: past profit",
+        "AUC gap": 0.113,
+        "95% CI low": 0.066,
+        "95% CI high": 0.158,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Boosting: behavior + track record  vs  Logistic: behavior + track record",
+        "AUC gap": -0.019,
+        "95% CI low": -0.052,
+        "95% CI high": 0.015,
+        "verdict": "no clear difference"
+      }
+    ],
+    "skilled_rate_by_decile_%": [
+      0.7261410788381742,
+      1.3485477178423237,
+      2.072538860103627,
+      2.1784232365145226,
+      2.4870466321243523,
+      1.970954356846473,
+      3.008298755186722,
+      3.6269430051813467,
+      4.771784232365145,
+      6.528497409326425
+    ],
+    "logistic_weights": [
+      {
+        "feature": "excess_hit_rate",
+        "weight": -0.183
+      },
+      {
+        "feature": "frac_both_sides",
+        "weight": -0.159
+      },
+      {
+        "feature": "frac_extreme_price",
+        "weight": -0.079
+      },
+      {
+        "feature": "avg_price_traded",
+        "weight": 0.112
+      },
+      {
+        "feature": "frac_held_to_end",
+        "weight": 0.146
+      },
+      {
+        "feature": "avg_trade_volume",
+        "weight": 0.153
+      },
+      {
+        "feature": "trades_per_day",
+        "weight": 0.166
+      },
+      {
+        "feature": "frac_maker_volume",
+        "weight": 0.226
+      },
+      {
+        "feature": "z_fair_train",
+        "weight": 0.453
+      }
+    ],
+    "top_decile": {
+      "skilled": 63,
+      "not_skilled": 902
+    },
+    "failure_cases": [
+      {
+        "feature (median)": "Trades at extreme prices",
+        "top 10%, skilled": 0.067,
+        "top 10%, not skilled": 0.045,
+        "all wallets": 0.128
+      },
+      {
+        "feature (median)": "Average price paid",
+        "top 10%, skilled": 0.519,
+        "top 10%, not skilled": 0.511,
+        "all wallets": 0.491
+      },
+      {
+        "feature (median)": "Trade size",
+        "top 10%, skilled": 304.413,
+        "top 10%, not skilled": 201.549,
+        "all wallets": 37.806
+      },
+      {
+        "feature (median)": "Trades per day",
+        "top 10%, skilled": 47.579,
+        "top 10%, not skilled": 19.2,
+        "all wallets": 6.0
+      },
+      {
+        "feature (median)": "Posts limit orders (maker share)",
+        "top 10%, skilled": 0.733,
+        "top 10%, not skilled": 0.677,
+        "all wallets": 0.0
+      },
+      {
+        "feature (median)": "Trades both sides of a market",
+        "top 10%, skilled": 0.225,
+        "top 10%, not skilled": 0.2,
+        "all wallets": 0.188
+      },
+      {
+        "feature (median)": "Holds to resolution",
+        "top 10%, skilled": 1.0,
+        "top 10%, not skilled": 1.0,
+        "all wallets": 1.0
+      },
+      {
+        "feature (median)": "Past hit rate above price paid",
+        "top 10%, skilled": 0.007,
+        "top 10%, not skilled": 0.019,
+        "all wallets": 0.004
+      },
+      {
+        "feature (median)": "Past fair-test score",
+        "top 10%, skilled": 0.762,
+        "top 10%, not skilled": 0.755,
+        "all wallets": -0.276
+      }
+    ]
+  },
+  "skill_score_model": {
+    "wallets": 9644,
+    "models": [
+      {
+        "model": "Baseline: past profit",
+        "rank correlation": 0.059,
+        "95% CI low": 0.04,
+        "95% CI high": 0.079,
+        "R\u00b2 (variation explained)": 0.003
+      },
+      {
+        "model": "Baseline: past skill score",
+        "rank correlation": 0.238,
+        "95% CI low": 0.219,
+        "95% CI high": 0.256,
+        "R\u00b2 (variation explained)": 0.106
+      },
+      {
+        "model": "Ridge: behavior",
+        "rank correlation": 0.31,
+        "95% CI low": 0.291,
+        "95% CI high": 0.329,
+        "R\u00b2 (variation explained)": 0.101
+      },
+      {
+        "model": "Ridge: behavior + track record",
+        "rank correlation": 0.347,
+        "95% CI low": 0.327,
+        "95% CI high": 0.365,
+        "R\u00b2 (variation explained)": 0.173
+      }
+    ],
+    "gaps": [
+      {
+        "comparison": "Ridge: behavior  vs  Baseline: past skill score",
+        "correlation gap": 0.072,
+        "95% CI low": 0.049,
+        "95% CI high": 0.093,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Ridge: behavior + track record  vs  Baseline: past skill score",
+        "correlation gap": 0.109,
+        "95% CI low": 0.094,
+        "95% CI high": 0.124,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Ridge: behavior + track record  vs  Baseline: past profit",
+        "correlation gap": 0.288,
+        "95% CI low": 0.262,
+        "95% CI high": 0.312,
+        "verdict": "better"
+      }
+    ],
+    "decile_means_main": [
+      -1.798976633143219,
+      -0.985258076008316,
+      -0.6780680838955456,
+      -0.4603335447022475,
+      -0.4310811365534272,
+      -0.3390043819465353,
+      -0.300112788531101,
+      -0.1848071498528546,
+      -0.08957921801819274,
+      0.03669042712632541
+    ],
+    "decile_means_past_skill": [
+      -1.5885316782707926,
+      -0.6648350334099908,
+      -0.563791963853703,
+      -0.45058617110262594,
+      -0.4909947855372555,
+      -0.46323597993193066,
+      -0.4926997001693937,
+      -0.23341188922988737,
+      -0.17252695322191602,
+      -0.10977047315384278
+    ]
+  },
+  "lose_model": {
+    "anti_skilled_rate": 0.1907,
+    "auc": [
+      {
+        "model": "Baseline: taker share",
+        "AUC": 0.526,
+        "95% CI low": 0.513,
+        "95% CI high": 0.539
+      },
+      {
+        "model": "Baseline: past skill",
+        "AUC": 0.674,
+        "95% CI low": 0.66,
+        "95% CI high": 0.688
+      },
+      {
+        "model": "Logistic: behavior",
+        "AUC": 0.734,
+        "95% CI low": 0.721,
+        "95% CI high": 0.747
+      },
+      {
+        "model": "Logistic: behavior + track record",
+        "AUC": 0.759,
+        "95% CI low": 0.747,
+        "95% CI high": 0.772
+      }
+    ],
+    "auc_gaps": [
+      {
+        "comparison": "Lose model  vs  taker share alone",
+        "AUC gap": 0.233,
+        "95% CI low": 0.215,
+        "95% CI high": 0.252,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Lose model  vs  past skill alone",
+        "AUC gap": 0.085,
+        "95% CI low": 0.074,
+        "95% CI high": 0.097,
+        "verdict": "better"
+      },
+      {
+        "comparison": "Lose model  vs  win model (5b)",
+        "AUC gap": 0.1,
+        "95% CI low": 0.067,
+        "95% CI high": 0.137,
+        "verdict": "better"
+      }
+    ],
+    "anti_skilled_by_decile_%": [
+      5.394190871369295,
+      6.535269709543569,
+      7.875647668393783,
+      10.78838174273859,
+      11.191709844559586,
+      12.863070539419086,
+      16.90871369294606,
+      25.28497409326425,
+      36.203319502074685,
+      57.61658031088083
+    ],
+    "weights": [
+      {
+        "feature": "Trades both sides of a market",
+        "weight": 0.515
+      },
+      {
+        "feature": "Average price paid",
+        "weight": 0.193
+      },
+      {
+        "feature": "Past hit rate above price paid",
+        "weight": 0.105
+      },
+      {
+        "feature": "Trades per day",
+        "weight": 0.088
+      },
+      {
+        "feature": "Trades at extreme prices",
+        "weight": -0.072
+      },
+      {
+        "feature": "Trade size",
+        "weight": -0.078
+      },
+      {
+        "feature": "Holds to resolution",
+        "weight": -0.268
+      },
+      {
+        "feature": "Posts limit orders (maker share)",
+        "weight": -0.281
+      },
+      {
+        "feature": "Past fair-test score",
+        "weight": -0.63
+      }
+    ],
+    "win_auc_same_wallets": 0.659
+  }
+}

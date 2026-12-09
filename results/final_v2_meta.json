@@ -1,0 +1,26 @@
+{
+  "split": "2025-11-17 03:23:09+00:00",
+  "cleaning": {
+    "raw trades": 7523893,
+    "after dropping dust trades": 7523808,
+    "after dropping self-trades": 7523808,
+    "after dropping markets with incomplete history": 6718349,
+    "markets dropped for incomplete history": 502,
+    "markets kept": 25197,
+    "first-half trades": 3214845,
+    "second-half trades": 3503504
+  },
+  "brier": {
+    "All trades": {
+      "trades": 6703178,
+      "brier": 0.15685236548755793
+    },
+    "Trades 24h+ before close": {
+      "trades": 2180472,
+      "brier": 0.1257640740748823
+    }
+  },
+  "wallets": 238852,
+  "market_makers_first_half": 65,
+  "market_makers_second_half": 85
+}
