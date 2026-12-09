@@ -1,4 +1,4 @@
-Video: https://www.youtube.com/watch?v=KffYCajxMFw
+Video: https://www.youtube.com/watch?v=Rr5Gwqp9Wko
 
 # Skill or luck? Who wins on Polymarket
 
